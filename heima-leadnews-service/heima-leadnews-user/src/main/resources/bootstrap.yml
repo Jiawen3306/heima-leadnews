@@ -1,0 +1,20 @@
+server:
+  port: 51801
+spring:
+  application:
+    name: leadnews-user
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 192.168.182.129
+        group: LEADNEWS_USER_GROUP
+        namespace: af32abc6-50e8-49dd-8b38-dafc472ecd18
+      config:
+        group: LEADNEWS_USER_GROUP
+        namespace: af32abc6-50e8-49dd-8b38-dafc472ecd18
+        server-addr: 192.168.182.129
+        file-extension: yml
+
