@@ -19,14 +19,7 @@
             <artifactId>mybatis-plus-annotation</artifactId>
             <version>${mybatis.plus.version}</version>
         </dependency>
-        
-        <!-- Swagger API文档支持 -->
-<!--        <dependency>-->
-<!--            <groupId>io.springfox</groupId>-->
-<!--            <artifactId>springfox-swagger2</artifactId>-->
-<!--            <version>3.0.0</version>-->
-<!--        </dependency>-->
-        
+
         <dependency>
             <groupId>org.mybatis</groupId>
             <artifactId>mybatis</artifactId>
@@ -47,7 +40,6 @@
             <artifactId>lombok</artifactId>
             <scope>provided</scope>
         </dependency>
-
 
 
         <!-- API 文档工具 - 使用 knife4j (基于 springdoc-openapi，兼容 Spring Boot 2.7+) -->

@@ -8,9 +8,10 @@ import org.springframework.boot.autoconfigure.kafka.KafkaAutoConfiguration;
 
 @SpringBootApplication(exclude = {
     KafkaAutoConfiguration.class,
-    HibernateJpaAutoConfiguration.class
+    HibernateJpaAutoConfiguration.class,
 })
 @MapperScan("com.heima.user.mapper")
+
 public class HeimaLeadnewsUserApplication {
 
     public static void main(String[] args) {

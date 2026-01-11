@@ -10,7 +10,7 @@ import com.heima.user.mapper.ApUserMapper;
 import com.heima.user.service.ApUserService;
 import com.heima.utils.common.AppJwtUtil;
 import lombok.AllArgsConstructor;
-import org.jsoup.internal.StringUtil;
+import org.apache.commons.lang3.StringUtils;
 import org.springframework.stereotype.Service;
 import org.springframework.util.DigestUtils;
 
@@ -27,7 +27,7 @@ public class ApUserServiceImpl extends ServiceImpl<ApUserMapper, ApUser>  implem
     public ResponseResult login(LoginDto dto) {
 
         // 游客同样返回token id = 0
-        if (StringUtil.isBlank(dto.getPhone()) && StringUtil.isBlank(dto.getPassword())){
+        if (StringUtils.isBlank(dto.getPhone()) && StringUtils.isBlank(dto.getPassword())){
             Map<String,Object> map = new HashMap<>();
             map.put("token", AppJwtUtil.getToken(0L));
             return ResponseResult.okResult(map);
