@@ -43,7 +43,7 @@ public class AuthorizeFilter implements Ordered, GatewayFilter {
         ServerHttpResponse response = exchange.getResponse();
         // 获取请求路径判断是否登录
         if (request.getURI().getPath().contains("/login")) {
-            // 放心
+            // 放行
             return chain.filter(exchange);
         }
         // 获取 token 是否存在
